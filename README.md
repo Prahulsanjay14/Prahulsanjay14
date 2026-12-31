@@ -20,4 +20,4 @@
 - **Data & Analytics:** SQL, DuckDB, Hadoop MapReduce, MongoDB Aggregation, Pandas, Plotly, Streamlit
 - **Engineering & Delivery:** Microsoft Azure (AZ-900), Docker, GitHub Actions, Pytest, Node.js, FastAPI
 
-[LinkedIn](https://www.linkedin.com/in/prahul-sanjay-t-96032b2a4)
+[LinkedIn](https://www.linkedin.com/in/prahul-sanjay-t-96032b2a4) • [LeetCode](https://leetcode.com/u/Prahulsanjay14) • [Email](mailto:prahulsanjay2006@gmail.com)
